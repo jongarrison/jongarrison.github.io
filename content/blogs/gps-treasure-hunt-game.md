@@ -88,6 +88,6 @@ It's a useful combination for a treasure hunt device!
 
 ## Conclusion and Code Repository
 
-I enjoy projects that bring software, electronics, and 3D design together. In this case, the goal wasn't just to fit the parts into a box. I wanted to leave the kids with something fun to use and something they could later take apart, understand, and change.
+I enjoy projects that bring software, electronics, and 3D design together. In this case, the goal wasn't just to create a game. I wanted to leave the kids with something fun to use and something they could later take apart, understand, and change.
 
 * [GPS Tresarch Hunt Firmware on Github](https://github.com/jongarrison/gps-treasure-hunt-game)

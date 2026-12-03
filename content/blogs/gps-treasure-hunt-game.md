@@ -32,8 +32,6 @@ The project was also an opportunity to give the kids something they could learn 
 
 * [GPS Tresarch Hunt Firmware on Github](https://github.com/jongarrison/gps-treasure-hunt-game)
 
-![The completed GPS treasure hunt device with its collapsible lantern expanded and lit.](/images/gps-treasure-hunt-game/lantern_mode.jpg)
-
 ## How to play
 
 A treasure hider finds a good spot to hide the treasure. Standing at that spot, they hold the device's one button for 5 seconds to **bond** to that location. This only works once the GPS signal quality bar at the top of the screen is mostly full. To improve the GPS fix, hold the device still with a clear view of the sky and let the fix settle before saving the location.

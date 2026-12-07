@@ -3,8 +3,9 @@ title: "Les Trois Mousquetaires: read in French"
 date: 2026-12-06T22:58:00-08:00
 author: "Jon"
 description: "Read Alexandre Dumas in French with inline English help, a reading bookmark, and vocabulary saved in your browser."
-summary: "A complete French novel with learning-focused English help, sentence by sentence."
+summary: "The complete French novel with learning-focused English help, sentence by sentence."
 layout: french-reader
+image: "/images/les-trois-mousquetaires/dumas-writing-preview.jpg"
 tags:
   - French
   - Learning
